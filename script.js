@@ -1,9 +1,3 @@
-function welcome(){
-document.getElementById("msg").innerHTML="Welcome to My Website! Thank you Dr. Maha Zaghlol ❤️";
-}
-function showHide(){
-document.getElementById("myTable").classList.toggle("hidden");
-}
-function changeColor(){
-document.body.classList.toggle("dark");
+𝒇𝒖𝒏𝒄𝒕𝒊𝒐𝒏 𝒘𝒆𝒍𝒄𝒐𝒎𝒆(){
+𝒅𝒐𝒄𝒖𝒎𝒆𝒏𝒕.𝒈𝒆𝒕𝑬𝒍𝒆𝒎𝒆𝒏𝒕𝑩𝒚𝑰𝒅("𝒎𝒔𝒈").𝒊𝒏𝒏𝒆𝒓𝑯𝑻𝑴𝑳="اهلا بيكم في موقعي ❤️";
 }
